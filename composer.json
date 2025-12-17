@@ -1,0 +1,15 @@
+{
+    "name": "user/lab8",
+    "autoload": {
+        "psr-4": {
+            "lab8\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "nfhfuhe",
+            "email": "vova28072007@mail.ru"
+        }
+    ],
+    "require": {}
+}
