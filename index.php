@@ -10,6 +10,5 @@ try {
     echo "Ошибка сумы: " . $ex->getMessage() . PHP_EOL;
 } catch (InsufficientFundsException $e) {
     echo "Ошибка средств: " . $ex->getMessage() . PHP_EOL;
-} catch (Exception $ex) {
-    echo "Общая ошибка: " . $ex->getMessage() . PHP_EOL;
 }
+
